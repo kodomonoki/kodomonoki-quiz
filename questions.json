@@ -6,13 +6,8 @@
       "type": "時事関連",
       "question": "日本の中央銀行はどこですか？",
       "correct": "日本銀行",
-      "wrongOptions": [
-        "財務省",
-        "金融庁",
-        "国会",
-        "最高裁判所"
-      ],
-      "explanation": "日本銀行は日本の中央銀行で、物価の安定などを目的として金融政策を行います。"
+      "wrongOptions": ["財務省", "金融庁", "国会", "最高裁判所"],
+      "explanation": "日本銀行は日本の中央銀行で、金融政策を行います。"
     },
     {
       "id": "news002",
@@ -20,13 +15,146 @@
       "type": "時事関連",
       "question": "日本の内閣総理大臣を指名するのはどこですか？",
       "correct": "国会",
-      "wrongOptions": [
-        "最高裁判所",
-        "内閣",
-        "都道府県議会",
-        "国民の直接投票"
-      ],
+      "wrongOptions": ["最高裁判所", "内閣", "都道府県議会", "国民の直接投票"],
       "explanation": "内閣総理大臣は国会の議決によって指名されます。"
+    },
+
+    {
+      "id": "geo001",
+      "category": "地理",
+      "level": 1,
+      "question": "日本で最も面積が大きい都道府県は？",
+      "correct": "北海道",
+      "wrongOptions": ["岩手県", "長野県", "福島県"],
+      "explanation": "北海道は日本で最も面積が大きい都道府県です。"
+    },
+    {
+      "id": "geo002",
+      "category": "地理",
+      "level": 2,
+      "question": "日本の太平洋側で冬に晴天が多い理由は？",
+      "correct": "季節風が山を越えると乾燥するため",
+      "wrongOptions": ["海流が止まるため", "偏西風がなくなるため", "台風が多いため"],
+      "explanation": "冬の季節風は日本海側に雪を降らせ、山を越えると乾燥します。"
+    },
+    {
+      "id": "geo003",
+      "category": "地理",
+      "level": 2,
+      "question": "日本の工業地帯で自動車工業が特に盛んなのは？",
+      "correct": "中京工業地帯",
+      "wrongOptions": ["京浜工業地帯", "阪神工業地帯", "北九州工業地帯"],
+      "explanation": "愛知県を中心とする中京工業地帯では自動車工業が盛んです。"
+    },
+    {
+      "id": "geo004",
+      "category": "地理",
+      "level": 2,
+      "question": "赤道付近に広がる気候帯は？",
+      "correct": "熱帯",
+      "wrongOptions": ["寒帯", "冷帯", "温帯"],
+      "explanation": "赤道付近は年間を通して気温が高い熱帯が広がっています。"
+    },
+    {
+      "id": "geo005",
+      "category": "地理",
+      "level": 3,
+      "question": "日本の排他的経済水域は原則何海里まで？",
+      "correct": "200海里",
+      "wrongOptions": ["12海里", "24海里", "100海里"],
+      "explanation": "排他的経済水域は原則として基線から200海里までです。"
+    },
+
+    {
+      "id": "his001",
+      "category": "歴史",
+      "level": 1,
+      "question": "鎌倉幕府を開いた人物は？",
+      "correct": "源頼朝",
+      "wrongOptions": ["平清盛", "足利尊氏", "徳川家康"],
+      "explanation": "源頼朝は鎌倉を拠点として武家政権を築きました。"
+    },
+    {
+      "id": "his002",
+      "category": "歴史",
+      "level": 2,
+      "question": "室町幕府を開いた人物は？",
+      "correct": "足利尊氏",
+      "wrongOptions": ["源頼朝", "織田信長", "徳川家康"],
+      "explanation": "足利尊氏が室町幕府を開きました。"
+    },
+    {
+      "id": "his003",
+      "category": "歴史",
+      "level": 2,
+      "question": "明治政府が1871年に行った改革は？",
+      "correct": "廃藩置県",
+      "wrongOptions": ["大政奉還", "地租改正", "版籍奉還"],
+      "explanation": "廃藩置県によって藩が廃止され、府県が設置されました。"
+    },
+    {
+      "id": "his004",
+      "category": "歴史",
+      "level": 2,
+      "question": "日清戦争が始まった年は？",
+      "correct": "1894年",
+      "wrongOptions": ["1868年", "1904年", "1914年"],
+      "explanation": "日清戦争は1894年に始まりました。"
+    },
+    {
+      "id": "his005",
+      "category": "歴史",
+      "level": 3,
+      "question": "日本国憲法が施行された日は？",
+      "correct": "1947年5月3日",
+      "wrongOptions": ["1945年8月15日", "1946年11月3日", "1952年4月28日"],
+      "explanation": "日本国憲法は1946年11月3日に公布され、1947年5月3日に施行されました。"
+    },
+
+    {
+      "id": "civ001",
+      "category": "公民",
+      "level": 1,
+      "question": "日本国憲法の三大原則に含まれないものは？",
+      "correct": "三権分立",
+      "wrongOptions": ["国民主権", "基本的人権の尊重", "平和主義"],
+      "explanation": "三大原則は国民主権・基本的人権の尊重・平和主義です。"
+    },
+    {
+      "id": "civ002",
+      "category": "公民",
+      "level": 2,
+      "question": "法律を制定する国の機関は？",
+      "correct": "国会",
+      "wrongOptions": ["内閣", "最高裁判所", "日本銀行"],
+      "explanation": "国会は国の唯一の立法機関です。"
+    },
+    {
+      "id": "civ003",
+      "category": "公民",
+      "level": 2,
+      "question": "日本の国政選挙で選挙権が認められるのは原則何歳以上？",
+      "correct": "18歳",
+      "wrongOptions": ["16歳", "20歳", "25歳"],
+      "explanation": "日本では18歳以上の日本国民に選挙権があります。"
+    },
+    {
+      "id": "civ004",
+      "category": "公民",
+      "level": 2,
+      "question": "内閣が担当する権力は？",
+      "correct": "行政権",
+      "wrongOptions": ["立法権", "司法権", "憲法制定権"],
+      "explanation": "内閣は行政権を担当します。"
+    },
+    {
+      "id": "civ005",
+      "category": "公民",
+      "level": 3,
+      "question": "地方自治体の長を選ぶのは誰？",
+      "correct": "住民",
+      "wrongOptions": ["内閣総理大臣", "国会", "最高裁判所"],
+      "explanation": "都道府県知事や市区町村長は住民の直接選挙で選ばれます。"
     }
   ]
 }
