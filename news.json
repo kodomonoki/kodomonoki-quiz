@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {"name": "NHKニュース", "category": "時事全般"},
+    {"name": "首相官邸", "category": "政治"},
+    {"name": "国会", "category": "政治"},
+    {"name": "日本銀行", "category": "経済"},
+    {"name": "国際連合", "category": "国際"},
+    {"name": "気象庁", "category": "地理"},
+    {"name": "総務省統計局", "category": "地理・公民"},
+    {"name": "財務省", "category": "経済"},
+    {"name": "外務省", "category": "国際"},
+    {"name": "文部科学省", "category": "教育"}
+  ],
+  "news": []
+}
