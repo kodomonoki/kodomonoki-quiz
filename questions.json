@@ -236,7 +236,7 @@
         "冬に降水量が最も多い"
       ],
       "explanation": "この雨温図では、夏に気温が高くなり、降水量も増えています。",
-      "image": "images/climate.png",
+      "image": "images/climate.png.png",
       "imageAlt": "月ごとの平均気温と降水量を示す雨温図",
       "imageCaption": "学習用の架空データ"
     }
