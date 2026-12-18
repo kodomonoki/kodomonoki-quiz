@@ -1,0 +1,32 @@
+name: NHKニュース接続確認
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: NHKのRSSに接続する
+        run: |
+          python - <<'PY'
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          url = "https://news.web.nhk/n-data/conf/na/rss/cat5.xml"
+
+          req = urllib.request.Request(
+              url,
+              headers={"User-Agent": "KodomonokiQuiz/1.0"}
+          )
+
+          with urllib.request.urlopen(req, timeout=20) as response:
+              data = response.read()
+
+          root = ET.fromstring(data)
+          items = root.findall(".//item")
+
+          print("NHKのRSSに接続できました")
+          print("取得できた項目数:", len(items))
+          PY
